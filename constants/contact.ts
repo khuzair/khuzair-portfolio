@@ -1,19 +1,19 @@
 export const contactData = {
-  email: "aazimsadan99@gmail.com",
-  phone: "+91 7054 750747",
+  email: "khujairahmad@gmail.com",
+  phone: "+91 7007 911687",
   location: "New Delhi, India",
-  linkedIn: "https://www.linkedin.com/in/aazim-sadan/",
+  linkedIn: "https://www.linkedin.com/in/ahmad-khuzair-15a160160/",
   contacts: [
     {
       type: "Email",
-      value: "aazimsadan99@gmail.com",
-      href: "mailto:aazimsadan99@gmail.com",
+      value: "khujairahmad@gmail.com",
+      href: "mailto:khujairahmad@gmail.com",
       icon: "Mail",
     },
     {
       type: "Phone",
-      value: "+91 7054 750747",
-      href: "tel:7054750747",
+      value: "+91 7007 911687",
+      href: "tel:7007911687",
       icon: "Phone",
     },
     {
@@ -24,8 +24,8 @@ export const contactData = {
     },
     {
       type: "LinkedIn",
-      value: "linkedin.com/in/aazim-sadan/",
-      href: "https://www.linkedin.com/in/aazim-sadan/",
+      value: "linkedin.com/in/ahmad-khuzair-15a160160/",
+      href: "https://www.linkedin.com/in/ahmad-khuzair-15a160160/",
       icon: "Linkedin",
     },
   ],

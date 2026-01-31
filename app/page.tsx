@@ -10,9 +10,9 @@ export default function Home() {
     <div className="mx-auto max-w-5xl space-y-20 py-10">
       <Hero />
       <Experience />
-      <Skills />
-      <Education />
+      <Skills />  
       <Projects />
+       <Education />
       <Contact />
     </div>
   )

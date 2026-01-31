@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Github, Linkedin, Download, Mail, MapPin } from "lucide-react"
 import { FaNode } from "react-icons/fa"
 import { RiNextjsFill, RiReactjsFill, RiTailwindCssFill, RiTwitterXLine } from "react-icons/ri"
-import { SiMongodb } from "react-icons/si"
+import { SiMongodb, SiFlask, SiDjango } from "react-icons/si"
 import Link from "next/link"
 
 export default function Hero() {
@@ -19,14 +19,14 @@ export default function Hero() {
           className="space-y-6 md:col-span-2"
         >
           <div className="space-y-2">
-            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">Aazim Sadan</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">Ahmad Khujair</h1>
             <p className="text-lg sm:text-xl text-muted-foreground">Full-Stack Developer</p>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-sm text-muted-foreground">
             <div className="flex items-center gap-1">
               <Mail className="h-4 w-4" />
-              <a href="mailto:aazimsadan99@gmail.com">aazimsadan99@gmail.com</a>
+              <a href="mailto:khujairahmad@gmail.com">khujairahmad@gmail.com</a>
             </div>
             <div className="flex items-center gap-1">
               <MapPin className="h-4 w-4" />
@@ -35,14 +35,14 @@ export default function Hero() {
           </div>
 
           <p className="text-muted-foreground text-sm sm:text-base">
-            A goal-oriented software developer with experience in building web applications using modern technologies
-            like React, Next.js, and more. Seeking to leverage my technical skills to deliver exceptional user
-            experiences.
+            Full Stack Developer with 3 years of experience in Django, DRF, React.js, Next.js, and AWS. Experienced in scalable backend
+            architecture, REST APIs, database optimization, cloud deployment, and performance-focused frontend development,
+            supporting products with 1M+ users
           </p>
 
           <div className="flex flex-wrap gap-2 sm:gap-3">
             <Link
-              href="/AazimResume.pdf"
+              href="/Ahmad_Khujair_FullStack_Developer_Resume.pdf"
               target="_blank"
               download
             >
@@ -51,7 +51,7 @@ export default function Hero() {
               </Button>
             </Link>
             <Link
-              href="https://github.com/Aazim-Sadan"
+              href="https://github.com/khuzair"
               target="_blank"
             >
               <Button variant="outline" size="sm" className="text-xs sm:text-sm">
@@ -59,7 +59,7 @@ export default function Hero() {
               </Button>
             </Link>
             <Link
-              href="mailto:aazimsadan99@gmail.com"
+              href="mailto:khujairahmad@gmail.com"
               target="_blank"
             >
               <Button variant="outline" size="sm" className="text-xs sm:text-sm">
@@ -75,7 +75,7 @@ export default function Hero() {
               </Button>
             </Link> */}
             <Link
-              href="https://www.linkedin.com/in/aazim-sadan"
+              href="https://www.linkedin.com/in/ahmad-khuzair-15a160160/"
               target="_blank"
             >
               <Button variant="outline" size="sm" className="text-xs sm:text-sm">
@@ -158,7 +158,7 @@ export default function Hero() {
                   }}
                   className="text-4xl text-green-600"
                 >
-                  <SiMongodb />
+                  <SiDjango />
                 </motion.div>
               </motion.div>
 
@@ -178,7 +178,7 @@ export default function Hero() {
                 }}
               >
                 <div className="text-4xl text-sky-500">
-                  <RiTailwindCssFill />
+                  <SiFlask />
                 </div>
               </motion.div>
             </div>
@@ -212,7 +212,7 @@ export default function Hero() {
                 delay: 1
               }}
             >
-              Tailwind CSS
+              Flask
             </motion.div>
 
             <motion.div
@@ -244,7 +244,7 @@ export default function Hero() {
                 delay: 1.5
               }}
             >
-              MongoDB
+              Django
             </motion.div>
           </div>
         </motion.div>

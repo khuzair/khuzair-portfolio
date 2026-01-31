@@ -1,8 +1,12 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { FaCss3, FaGitAlt, FaGithub, FaHtml5, FaJs, FaReact } from "react-icons/fa";
-import { SiFirebase, SiMongodb, SiMysql, SiPostgresql, SiPostman, SiShadcnui, SiTypescript } from "react-icons/si";
+import { FaCss3, FaGitAlt, FaGithub, FaHtml5, FaJs, FaPython, FaReact, FaDocker, FaAws, FaChrome } from "react-icons/fa";
+import { SiDjango, SiFirebase, SiFlask, 
+  SiMongodb, SiMysql, SiPostgresql, SiCircleci, SiPostman,
+  SiShadcnui, SiTypescript, SiDart, SiFlutter, 
+  SiKubernetes, SiTestinglibrary, 
+  SiSelenium} from "react-icons/si";
 import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
 import { VscVscode } from "react-icons/vsc";
 import {  IoLogoVercel } from "react-icons/io5";
@@ -10,6 +14,18 @@ import { skillsData } from "@/constants/skills";
 
 
 const iconMap: Record<string, React.ReactNode> = {
+  FaAws: <FaAws />,
+  SiTestinglibrary: <SiTestinglibrary />,
+  FaChrome: <FaChrome />,
+  SiSelenium: <SiSelenium />,
+  SiCircleci: <SiCircleci />,
+  SiKubernetes: <SiKubernetes />,
+  FaDocker: <FaDocker />,
+  FaPython: <FaPython />,
+  SiDjango: <SiDjango />,
+  SiFlask: <SiFlask />,
+  SiFlutter: <SiFlutter />,
+  SiDart: <SiDart />,
   FaJs: <FaJs />,
   FaReact: <FaReact />,
   SiTypescript: <SiTypescript />,

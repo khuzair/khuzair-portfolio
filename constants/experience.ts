@@ -1,27 +1,24 @@
 export const experienceData = [
   {
-    title: "Frontend Developer",
+    title: "Full Stack Developer",
     company: "BuyBacKart",
-    period: "Sep 2025 – Present",
+    period: "March 2023 – Present",
     responsibilities: [
-      "Built and maintained scalable web applications using Next.js and React.js",
-      "Developed cross-platform mobile apps using React Native, ensuring performance and smooth UX",
-      "Reduced page load time by 40% and boosted Lighthouse score by 25 points via lazy loading, optimized dataflows, and unused JS removal",
-      "Increased organic traffic by 30-50% by fixing indexability, metadata, and canonical tag issues",
-      "Built reusable React components and optimized API integration, cutting development time by 35%"
+      "Engineered scalable backend functionalities with Python and Django, optimizing backend data pipelines to improve processing speed by 30%, reduce server load by 22%, and significantly enhance overall system performance",
+      "Designed a dynamic UI with React and Redux, boosting user engagement by 30% and supporting over 1 million users",
+      "Optimized MySQL queries, indexes, and schema design to reduce query latency and improve system reliability"
     ],
-    skills: ["React", "Next.js", "React Native", "Type Script", "UI/UX", "Responsive Design"],
+    skills: ["Python", "Django", "React.js", "Next.js", "AWS", "Flutter", "Dart ", "React Native", "JavaScript", "TypeScript", "MySQL", "PostgreSQL"],
   },
   {
-    title: "Full Stack Developer Intern",
-    company: "Vaishali Tech",
-    period: "Mar 2025 – Jun 2025",
+    title: "Backend Developer Intern",
+    company: "Vecros",
+    period: "Oct 2022 – Dec 2022",
     responsibilities: [
-      "Integrated VAST-compliant ad player in LG webOS with JavaScript for dynamic ad insertion and playback",
-      "Built a Slack Bot that sends real-time lead and query notifications to internal teams, reducing response time",
-      "Migrated the OTP flow from Firebase to AWS SNS, enhancing reliability and reducing delivery failures",
-      "Developed NestJS API to capture JustDial leads and trigger Exotel IVR calls, automating intake and follow-up",
+      "Developed scalable serverless APIs with AWS Lambda, reducing infrastructure costs",
+      "Configured AWS API Gateway to deploy RESTful APIs, cutting latency by 20% and improving request efficiency",
+      "Configured DynamoDB to support low-latency, high-throughput data operations within serverless APIs, significantly improving system responsiveness",
     ],
-    skills: ["React", "JavaScript", "NestJS", "AWS"],
+    skills: ["Python", "AWS Lambda", "DynamoDB", "API Gateway", "Serverless Framework", ""],
   },
 ]

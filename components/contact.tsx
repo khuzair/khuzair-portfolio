@@ -132,7 +132,7 @@ export default function Contact() {
                 {
                   icon: Phone,
                   label: "Phone",
-                  href: `tel:7502461630`,
+                  href: `tel:7007911687`,
                   value: contactData.phone,
                   external: false
                 },
@@ -147,7 +147,7 @@ export default function Contact() {
                   icon: Linkedin,
                   label: "LinkedIn",
                   href: contactData.linkedIn,
-                  value: "linkedin.com/in/aazim-sadan",
+                  value: "linkedin.com/in/ahmad-khuzair-15a160160/",
                   external: true
                 }
               ].map((item, idx) => (

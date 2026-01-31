@@ -12,8 +12,8 @@ import { Analytics } from "@vercel/analytics/next"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Aazim Sadan - Software Developer",
-  description: "Portfolio website of Aazim Sadan, a Software Developer",
+  title: "Ahmad Khujair - Software Developer",
+  description: "Portfolio website of Ahmad Khujair, a Software Developer",
   icons: {
     icon: [
       { url: '/aazim.png', sizes: 'any', type: 'image/x-icon' },
@@ -46,7 +46,7 @@ export default function RootLayout({
             <Header />
             <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">{children}</main>
             <footer className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-muted-foreground">
-              © {new Date().getFullYear()} Aazim. All rights reserved.
+              © {new Date().getFullYear()} Khujair. All rights reserved.
             </footer>
           </Suspense>
         </ThemeProvider>
