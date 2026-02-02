@@ -27,7 +27,7 @@ export default function Projects() {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <motion.h2 
+        <motion.h2
           className="text-3xl font-bold mb-10"
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -47,7 +47,7 @@ export default function Projects() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="grid md:grid-cols-2 gap-6 border rounded-xl overflow-hidden group"
             >
-              <motion.div 
+              <motion.div
                 className="overflow-hidden relative h-[300px] md:h-full border-b md:border-b-0 md:border-r"
                 whileHover={{ scale: 1.05 }}
               >
@@ -62,20 +62,20 @@ export default function Projects() {
                 </div>
               </motion.div>
 
-  <motion.div 
+              <motion.div
                 className="p-6 space-y-4"
                 initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 + 0.1 }}
               >
-                <motion.h3 
+                <motion.h3
                   className="text-xl font-bold"
                   whileHover={{ x: 5 }}
                 >
                   {project.title}
                 </motion.h3>
-                <motion.p 
+                <motion.p
                   className="text-muted-foreground"
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
@@ -101,7 +101,7 @@ export default function Projects() {
                 </div>
 
                 <div className="space-y-2">
-                  <motion.h4 
+                  <motion.h4
                     className="font-semibold"
                     initial={{ opacity: 0, x: -10 }}
                     whileInView={{ opacity: 1, x: 0 }}
@@ -110,7 +110,7 @@ export default function Projects() {
                   >
                     Key Features:
                   </motion.h4>
-                  <motion.ul 
+                  <motion.ul
                     className="list-disc pl-5 space-y-1"
                     variants={containerVariants}
                     initial="hidden"
@@ -118,8 +118,8 @@ export default function Projects() {
                     viewport={{ once: true }}
                   >
                     {project.features.map((feature, idx) => (
-                      <motion.li 
-                        key={idx} 
+                      <motion.li
+                        key={idx}
                         className="text-sm"
                         initial={{ opacity: 0, x: -10 }}
                         whileInView={{ opacity: 1, x: 0 }}
@@ -132,7 +132,7 @@ export default function Projects() {
                   </motion.ul>
                 </div>
 
-                <motion.div 
+                <motion.div
                   className="flex gap-3 pt-2"
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}

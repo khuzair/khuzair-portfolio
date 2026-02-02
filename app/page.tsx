@@ -7,12 +7,12 @@ import Contact from "@/components/contact"
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-5xl space-y-20 py-10">
+    <div className="mx-auto max-w-5xl space-y-5 py-10">
       <Hero />
       <Experience />
       <Skills />  
       <Projects />
-       <Education />
+      <Education />
       <Contact />
     </div>
   )

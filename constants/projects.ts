@@ -2,9 +2,9 @@ export const projectsData = [
   {
     title: "BuyBacKart",
     description:
-      "BuyBackart is a digital buyback platform that simplifies the resale of used electronics by offering instant, condition-based pricing, doorstep pickup, and secure payments. It ensures a transparent, fast, and reliable experience while preventing price manipulation through strong backend validation and seamless system design.",
-    image: "/summaize.webp",
-    tags: ["Python", "Django", "Django Rest Framework", "MySQL", "React.js", "Typescript", "Redux-Toolkit", "AWS"],
+      "BuyBackart is a digital platform offering condition-based pricing, doorstep pickup, and secure payments with strong backend validation.",
+    image: "/buybackart.webp",
+    tags: ["Python", "Django", "MySQL", "React.js", "Typescript", "Redux-Toolkit", "AWS"],
     demoUrl: "https://buybackart.com/",
     githubUrl: "",
     features: [
@@ -17,9 +17,9 @@ export const projectsData = [
   {
     title: "SellNService",
     description:
-      "SellNservice is an all-in-one platform that allows users to sell used devices or book repair services through a single, seamless experience. Along with instant device pricing and resale, users can diagnose issues, choose repair services, and schedule doorstep repair or service orders.",
-    image: "/chatapp.webp",
-    tags: ["Python", "Django", "Django Rest Framework",  "PostgreSQL", "Next.js", "Next Auth", "Typescript", "Tailwind CSS", "AWS"],
+      "SellNservice is a unified platform that lets users sell used devices or book repair services with instant pricing, issue diagnosis, and convenient doorstep service.",
+    image: "/prajwalInfra.webp",
+    tags: ["Python", "Django", "PostgreSQL", "Next.js", "Next Auth", "Typescript", "AWS"],
     demoUrl: "https://sellnservice.com/",
     githubUrl: "",
     features: [
@@ -33,9 +33,9 @@ export const projectsData = [
   {
     title: "Prajwal Infra",
     description:
-      "Prajwal Infra is an e-commerce platform for purchasing premium home décor and interior products. Users can browse curated collections, view detailed product information, add items to cart, and place orders through a smooth and secure checkout experience.",
-    image: "/AceMockAI.webp",
-    tags: ["Node", "MongoDB", "Express", "React.js", "Firebase"],
+      "Prajwal Infra is an e-commerce platform for buying premium home décor and interior products with a smooth browsing, cart, and secure checkout experience.",
+    image: "/sellnservice.webp",
+    tags: ["Node.js", "MongoDB", "Express", "React.js", "Firebase"],
     demoUrl: "https://prajwalinfra.com/",
     githubUrl: "",
     features: [
