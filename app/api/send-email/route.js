@@ -16,13 +16,12 @@ export async function POST(request) {
     // Email to you (original functionality)
     const mailOptionsToYou = {
       from: process.env.EMAIL_USER,
-      to: 'aazimsadan99@gmail.com',
+      to: process.env.EMAIL_USER,
       subject: `Aazim Sadan | New message from ${name} (${email})`,
       text: message,
       html: `
         <h3>New Contact Form Submission</h3>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Name:</strong> ${name}</p> <p><strong>Email:</strong> ${email}</p>
         <p><strong>Message:</strong> ${message}</p>
       `,
     }
