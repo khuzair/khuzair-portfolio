@@ -17,7 +17,7 @@ export async function POST(request) {
     const mailOptionsToYou = {
       from: process.env.EMAIL_USER,
       to: process.env.EMAIL_USER,
-      subject: `Aazim Sadan | New message from ${name} (${email})`,
+      subject: `Ahmad Khujair | New message from ${name} (${email})`,
       text: message,
       html: `
         <h3>New Contact Form Submission</h3>
@@ -30,7 +30,7 @@ export async function POST(request) {
     const mailOptionsToUser = {
       from: process.env.EMAIL_USER,
       to: email,
-      subject: 'Thank you for contacting Aazim.',
+      subject: 'Thank you for contacting Khujair.',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #333;">Thank you for reaching out!</h2>
@@ -43,7 +43,7 @@ export async function POST(request) {
           </div>
           
           <p>Best regards,<br>
-          <strong>Aazim.</strong></p>
+          <strong>Khujair.</strong></p>
           
           <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;">
           <p style="font-size: 12px; color: #888;">This is an automated confirmation email. Please do not reply to this email.</p>
