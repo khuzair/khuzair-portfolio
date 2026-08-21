@@ -20,7 +20,7 @@ export default function Hero() {
         >
           <div className="space-y-2">
             <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">Ahmad Khujair</h1>
-            <p className="text-lg sm:text-xl text-muted-foreground">Full-Stack Developer</p>
+            <p className="text-lg sm:text-xl text-muted-foreground">Backend Developer</p>
           </div>
 
           <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-sm text-muted-foreground">
