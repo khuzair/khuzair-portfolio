@@ -20,11 +20,6 @@ export const skillsData = [
     title: "Databases",
     skills: [
       {
-        name: "MongoDB",
-        iconName: "SiMongodb",
-        color: "text-green-500"
-      },
-      {
         name: "PostgreSQL",
         iconName: "SiPostgresql",
         color: "text-blue-700"
@@ -33,6 +28,16 @@ export const skillsData = [
         name: "MySQL",
         iconName: "SiMysql",
         color: "text-blue-600"
+      },
+      {
+        name: "MongoDB",
+        iconName: "SiMongodb",
+        color: "text-green-500"
+      },
+      {
+        name: "DynamoDB",
+        iconName: "FaAws",
+        color: "text-yellow-500"
       }
     ]
   },
@@ -41,6 +46,16 @@ export const skillsData = [
     skills: [
       {
         name: "AWS",
+        iconName: "FaAws",
+        color: "text-yellow-500"
+      },
+      {
+        name: "AWS EKS",
+        iconName: "FaAws",
+        color: "text-yellow-500"
+      },
+      {
+        name: "AWS ECR",
         iconName: "FaAws",
         color: "text-yellow-500"
       },

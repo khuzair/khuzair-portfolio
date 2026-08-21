@@ -35,9 +35,10 @@ export default function Hero() {
           </div>
 
           <p className="text-muted-foreground text-sm sm:text-base">
-            Full Stack Developer with 3 years of experience in Django, DRF, React.js, Next.js, and AWS. Experienced in scalable backend
-            architecture, REST APIs, database optimization, cloud deployment, and performance-focused frontend development,
-            supporting products with 1M+ users
+            Backend Developer with 3+ years of experience building scalable and high-performance web applications 
+            using Python, Django, React, and AWS. I specialize in backend architecture, REST APIs, database optimization, 
+            cloud deployment, and developing reliable end-to-end products. I enjoy solving complex problems and turning 
+            ideas into scalable, production-ready solutions.
           </p>
 
           <div className="flex flex-wrap gap-2 sm:gap-3">

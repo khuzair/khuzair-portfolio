@@ -5,8 +5,8 @@ import { FaCss3, FaGitAlt, FaGithub, FaHtml5, FaJs, FaPython, FaReact, FaDocker,
 import { SiDjango, SiFirebase, SiFlask, 
   SiMongodb, SiMysql, SiPostgresql, SiCircleci, SiPostman,
   SiShadcnui, SiTypescript, SiDart, SiFlutter, 
-  SiKubernetes, SiTestinglibrary, 
-  SiSelenium} from "react-icons/si";
+  SiKubernetes, SiTestinglibrary, SiSelenium,
+} from "react-icons/si";
 import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
 import { VscVscode } from "react-icons/vsc";
 import {  IoLogoVercel } from "react-icons/io5";
